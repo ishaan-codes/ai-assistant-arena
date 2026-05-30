@@ -48,14 +48,14 @@ A comprehensive project that builds **two AI personal assistants** — one using
 │                    Gradio 6.x Web Interface                    │
 ├──────────────────────┬─────────────────────────────────────────┤
 │  🦙 OSS Tab          │  🧠 Frontier Tab                       │
-│  Llama 3.3 70B       │  Gemini Flash Lite                     │
-│  via Groq API        │  via Google AI API                     │
+│  Llama 3.3 70B       │  Gemini Flash Lite                      │
+│  via Groq API        │  via Google AI API                      │
 ├──────────────────────┴─────────────────────────────────────────┤
 │                      Bonus Feature Layers                      │
-│  🛡️ Guardrails  │ 🧠 Memory │ 🔧 Tools │ 📊 Observability   │
+│  🛡️ Guardrails  │ 🧠 Memory │ 🔧 Tools │ 📊 Observability    │
 ├────────────────────────────────────────────────────────────────┤
 │                    Evaluation Framework                        │
-│  30 test prompts │ LLM-as-Judge (Llama 3.3) │ Visual Report   │
+│  30 test prompts │ LLM-as-Judge (Llama 3.3) │ Visual Report    │
 └────────────────────────────────────────────────────────────────┘
 ```
 
